@@ -1,0 +1,5 @@
+{
+  "name": "SARAVANAN 2010 Chess",
+  "description": "A 2D chess game built with React, TypeScript, and Tailwind CSS. Players can move pieces according to standard chess rules on an 8x8 board, with the goal of checkmating the opponent's king.",
+  "requestFramePermissions": []
+}
